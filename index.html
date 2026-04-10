@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romantic Love</title>
+    <style>
+        body {
+            background: linear-gradient(45deg, #ffcccc, #ff99cc);
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: white;
+        }
+        .heart {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 15px;
+            height: 15px;
+            background-color: pink;
+            transform: rotate(45deg);
+            animation: float 5s infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0) rotate(45deg); }
+            50% { transform: translateY(-10px) rotate(45deg); }
+            100% { transform: translateY(0) rotate(45deg); }
+        }
+        .gallery {
+            margin-top: 50px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .gallery img {
+            margin: 10px;
+            border-radius: 10px;
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bem-vinda ao meu site, meu amor!</h1>
+    <p>Oi minha princesa, Desculpa por não ter dado um presente no seu dia especial, me perdoa de verdade mesmo, Saiba que eu te amo do fundo meu coração, que vc é meu tudo, minha mulher e minha futura esposa, Eu amo vc e a mavie, minhas duas princesas, te vi ontem e ja to com saudades de ver vc, te beijar, te abraçar e passar meu tempo ao seu lado, Sou tão feliz em ter vc , não sabe o quanto, to apaixonado novamente por vc, amo seus olhos, seu olhar, seu sorriso, sua voz, seu jeito, amo dar risadas com vc, brincar. Criei esse site como uma forma de me desculpar pelo seu aniversário e pelo presente que não lhe dei, te prometo que esse ano vai ser diferente ❤️</p>
+
+    <div class="gallery">
+        <img src="https://photos.app.goo.gl/6fHybV5jxTPZBwXz8" alt="Foto 1">
+        <img src="https://photos.app.goo.gl/nRqrLKVExnszf3Tc7" alt="Foto 2">
+        <img src="https://photos.app.goo.gl/5sTTmJDSZLfSoLEe6" alt="Foto 3">
+    </div>
+
+    <iframe width="0" height="0" src="https://www.youtube.com/embed/3JiMr-HgHJ8?autoplay=1&mute=1" frameborder="0" allow="autoplay"></iframe>
+
+    <script>
+        for (let i = 0; i < 50; i++) {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 2 + 3 + 's';
+            document.body.appendChild(heart);
+        }
+    </script>
+</body>
+</html>
